@@ -12,3 +12,6 @@ Player 2:
 Key A dan D untuk gerakan kiri dan kanan
 X untuk Lompat
 Double X untuk lompat 2 kali
+
+Save di Data: D Jangan Buat Folder lagi di Data D biar tidak terjadi error
+
